@@ -1,0 +1,10 @@
+PRODUCT QUANTIZATION VECTOR INDEX BENCHMARK RESULTS
+=============================================================
+Average Latency (Exact L2): 1.833 ms/query
+Average Latency (PQ ADC): 1.476 ms/query
+Memory Footprint (Exact L2): 29.30 MB
+Memory Footprint (PQ Total): 0.8263 MB
+Index Build Time: 110.51s
+Compression Ratio: 384.0x
+Recall@1: 0.0000
+Recall@10: 0.0120
